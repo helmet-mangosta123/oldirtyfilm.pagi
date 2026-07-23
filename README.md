@@ -1,2 +1,2 @@
 # oldirtyfilm.pagi
-FR,RE
+FS,RE
